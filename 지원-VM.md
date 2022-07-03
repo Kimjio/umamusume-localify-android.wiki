@@ -11,6 +11,6 @@
 |------|--------|--------------|----------|------|
 | Mumu | 9 | 9 | ✅ |
 | Nox | 7.0.3.0 | 9 | ✅ | 소리 딜레이 있음 (VM 문제) |
-| BlueStacks | 5.8.101 | 9 | ❌ | Zygisk 작동안함 |
+| BlueStacks | 5.8.101 | 9 | ✅ | Zygisk 작동안함 |
 | MEmu | 8.0.2 | 9 | ❌ | Magisk 작동안함 |
 | Windows Subsystem for Android | 2204 | 12.1 | 🤔 | Cygames 로고 표시 후 다음으로 넘어가지 않음 |
