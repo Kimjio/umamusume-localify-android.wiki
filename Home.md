@@ -1,4 +1,5 @@
 - [지원 VM](https://github.com/Kimjio/umamusume-localify-android/wiki/%EC%A7%80%EC%9B%90-VM)
 - 설치하기
+  - [블루스택](https://github.com/Kimjio/umamusume-localify-android/wiki/%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0-(%EB%B8%94%EB%A3%A8%EC%8A%A4%ED%83%9D))
   - [뮤뮤](https://github.com/Kimjio/umamusume-localify-android/wiki/%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0-(%EB%AE%A4%EB%AE%A4))
   - [녹스](https://github.com/Kimjio/umamusume-localify-android/wiki/%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0-(%EB%85%B9%EC%8A%A4))
