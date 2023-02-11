@@ -11,7 +11,8 @@
 |------|--------|--------------|----------|------|
 | Mumu | 12.0.4.0 | 12.1 | ✅ |
 | Nox | 7.0.3.8 | 9 | ✅ | 소리 딜레이 있음 (VM 문제) |
-| BlueStacks | 5.9.400.1021 | 9 | ✅ | ramdisk의 init.zygote*.rc 수정으로 Zygisk 구동 가능 |
+| BlueStacks | 5.10 | 9 | ✅ | ramdisk의 init.zygote*.rc 수정으로 Zygisk 구동 가능 |
+| BlueStacks | 5.10 | 11 | ✅ | /system/etc/init.d/hw에 있는 init.zygote*.rc 수정으로 Zygisk 구동 가능 |
 | MEmu | 8.0.2 | 9 | ❌ | Magisk 작동안함 |
 | Windows Subsystem for Android | 2204 | 12.1 | 🤔 | Cygames 로고 표시 후 다음으로 넘어가지 않음 |
 | LDPlayer | 9.0.28 | 9 | ✅ |
