@@ -15,3 +15,4 @@
 | MEmu | 8.0.2 | 9 | ❌ | Magisk 작동안함 |
 | Windows Subsystem for Android | 2204 | 12.1 | 🤔 | Cygames 로고 표시 후 다음으로 넘어가지 않음 |
 | LDPlayer | 9.0.28 | 9 | ✅ |
+| Waydroid | 1.3.4 | 11 (18.1_20230128-2) | ✅ | Arch Linux / xanmod |
